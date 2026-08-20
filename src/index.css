@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0A0A0A;
+  --paper: #FFFFFF;
+  --grey: #8C8C8C;
+  --grey-light: #E5E5E5;
+  --line: rgba(10, 10, 10, 0.12);
+  --line-soft: rgba(255, 255, 255, 0.16);
+  --accent: #FF3B1F;
+}
+
+/* Custom Typography Classes mapped to Google Fonts */
+.font-amorenchia {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-rothen {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-defloras {
+  font-family: 'Mrs Saint Delafield', cursive;
+}
+
+.font-almine {
+  font-family: 'Abril Fatface', Impact, serif;
+}
+
+.font-brotherland {
+  font-family: 'Rye', serif;
+}
+
+.font-ui {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marquee-scroll 24s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+.dark-theme ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dikas Studio — Type Foundry",
+  "description": "Independent digital type foundry from Bogor, Indonesia showcasing handcrafted serif, script, and display typefaces with live Type Lab tester, glyph inspector, specimen pairing, and licensing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
